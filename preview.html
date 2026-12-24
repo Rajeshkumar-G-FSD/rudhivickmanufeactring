@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ridhvick Uniforms Preview</title><style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root{--navy:#071d3d;--green:#378b0b;--bright:#54b51b;--text:#071a39;--muted:#28364b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--text);font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.site-header{height:60px;background:#fff;position:relative;z-index:5}
+.header-inner{height:100%;max-width:1440px;margin:auto;padding:0 3.4%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:9px;min-width:230px}
+.brand-mark{font-size:48px;font-weight:900;line-height:.8;font-style:italic;letter-spacing:-9px;color:#0b2447;text-shadow:-5px 5px 0 #4b9d16;padding-right:8px;transform:skew(-12deg)}
+.brand-words{display:flex;flex-direction:column;line-height:.98;letter-spacing:.3px}
+.brand-words strong{font-size:22px;font-weight:900;color:#10213d}
+.brand-words b{font-size:19px;letter-spacing:1.5px;color:#378b0b}
+.main-nav{display:flex;align-items:center;gap:clamp(18px,3.3vw,48px);height:100%;font-size:14px;font-weight:800;white-space:nowrap}
+.main-nav a{height:100%;display:flex;align-items:center;position:relative}
+.main-nav a.active{color:#267a08}
+.main-nav a.active:after{content:"";position:absolute;height:4px;border-radius:5px;background:#388d0d;bottom:8px;left:0;right:0}
+.chevron{font-size:17px;margin-left:4px}
+.header-cta{background:var(--navy);color:white;border-radius:9px;padding:10px 17px;font-size:14px;font-weight:800;white-space:nowrap;box-shadow:0 3px 6px #00152d25}
+.mail-icon{font-size:19px;margin-right:7px;vertical-align:-1px}
+.hero{height:248px;background:var(--navy);position:relative;overflow:hidden;display:flex;color:white}
+.hero-copy{width:47%;padding:32px 0 20px 3.4%;position:relative;z-index:2;background:linear-gradient(90deg,#061b39 88%,#061b39 89%,transparent 100%)}
+.hero-copy h1{font-size:clamp(28px,3.5vw,40px);line-height:1.08;letter-spacing:-1.3px;margin:3px 0 12px;font-weight:900}
+.hero-copy h1 em{font-style:normal;color:#9be34b}
+.hero-copy p{font-size:16px;line-height:1.4;margin:0 0 17px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:10px;padding:11px 15px;font-size:13px;font-weight:800;white-space:nowrap}
+.button b{font-size:19px;line-height:12px}
+.button-green{background:linear-gradient(110deg,#3a920d,#4da90d);color:#fff}
+.button-outline{border:2px solid white;color:white;padding:9px 13px;background:#071d3d80}
+.grid-icon{font-size:19px}
+.hero-photo{position:absolute;right:0;top:0;width:58%;height:100%;clip-path:polygon(9% 0,100% 0,100% 100%,0 100%);background:#6c982f}
+.hero-photo img{height:100%;width:100%;object-fit:cover;object-position:center 35%}
+.benefits{min-height:94px;background:#fbfcfd;display:grid;grid-template-columns:repeat(4,1fr);align-items:center;padding:12px 4%;border-bottom:1px solid #edf0f3}
+.benefit{display:flex;align-items:center;justify-content:center;gap:16px;min-height:55px;border-right:1px solid #cbd1d9}
+.benefit:last-child{border:0}
+.benefit-icon{font-size:44px;line-height:1;color:#347e13;font-weight:600}
+.benefit h3{font-size:16px;line-height:1.05;margin:0 0 3px;font-weight:900;letter-spacing:-.4px}
+.benefit p{font-size:12px;line-height:1.25;margin:0;color:#111b2d}
+.ranges{padding:18px 2.3% 0}
+.intro-heading{text-align:center;margin-bottom:17px}
+.intro-heading h2{font-size:34px;letter-spacing:-1.2px;margin:0 0 3px;font-weight:900}
+.green-underline{display:block;width:73px;height:4px;border-radius:4px;background:#398d10;margin:0 auto}
+.intro-heading p{font-size:15px;margin:10px 0 0}
+.range-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.range-card{height:234px;border-radius:17px;overflow:hidden;display:flex;position:relative;align-items:center;padding:19px}
+.knitted-range{background:#f0f8e8}
+.woven-range{background:#eaf3fc}
+.range-copy{width:49%;position:relative;z-index:1}
+.range-copy h3{font-size:26px;line-height:1;margin:0 0 15px;font-weight:900;letter-spacing:-.8px;border-left:6px solid #3c9411;padding:4px 0 4px 13px}
+.range-copy p{font-size:15px;line-height:1.35;margin:0 0 18px;max-width:220px}
+.range-card img{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.range-card .button{padding:10px 17px}
+.catalog{padding:0 2.4%}
+.catalog-section{padding-top:17px}
+.section-heading{display:flex;align-items:center;justify-content:space-between;margin:0 8px 12px}
+.section-heading h2{font-size:27px;letter-spacing:-.8px;margin:0 0 5px;font-weight:900}
+.section-heading .green-underline{margin:0;width:64px;height:4px}
+.section-heading>a{color:#236d08;font-size:13px;font-weight:800;white-space:nowrap}
+.section-heading>a span,.text-link span{font-size:20px;vertical-align:-1px;margin-left:5px}
+.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.product-card{border:1px solid #e3e5e8;border-radius:12px;overflow:hidden;box-shadow:0 2px 3px #001a3218;background:#fff;min-width:0}
+.product-image{display:block;height:143px;background:#f0f0f0;overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:cover;display:block}
+.product-copy{padding:7px 12px 9px}
+.product-copy h3{font-size:15px;line-height:1.1;margin:0 0 4px;font-weight:900;letter-spacing:-.4px}
+.product-copy p{font-size:11.5px;line-height:1.28;margin:0 0 5px;min-height:29px;color:#172033}
+.text-link{font-size:12px;font-weight:800;color:#236d08}
+.empty-state{color:#667085;padding:20px}
+.enquiry-banner{margin:22px 1.7% 12px;min-height:80px;border-radius:13px;background:linear-gradient(100deg,#092344,#001832);color:#fff;display:flex;align-items:center;padding:10px 26px;gap:30px}
+.school-icon{width:160px;text-align:center;border-right:2px solid #d6e1ee;font-size:54px;line-height:1;font-weight:400;position:relative}
+.school-icon span{font-size:25px;position:absolute;left:calc(50% - 13px);top:23px}
+.enquiry-copy{flex:1}
+.enquiry-copy h2{font-size:23px;margin:0 0 3px;font-weight:900;letter-spacing:-.6px}
+.enquiry-copy p{font-size:12px;line-height:1.35;margin:0}
+.enquiry-banner>.button{font-size:14px;padding:12px 17px}
+.site-footer{background:#061c39;color:#fff;padding:18px 4% 22px}
+.footer-inner{max-width:1400px;margin:auto;display:grid;grid-template-columns:1.3fr .8fr .9fr 1.25fr;gap:35px;align-items:center}
+.brand-footer{border-right:2px solid #d3deea;min-height:68px}
+.brand-footer .brand-mark{font-size:52px;color:#fff}
+.brand-footer .brand-words strong{font-size:25px;color:#fff}
+.brand-footer .brand-words b{font-size:20px}
+.footer-col{display:flex;flex-direction:column;gap:5px;font-size:12px}
+.footer-col h3{font-size:15px;margin:0 0 2px}
+.footer-col a,.footer-col span{color:#f2f5fa}
+.contact-col{border-left:2px solid #d3deea;padding-left:42px}
+@media(max-width:900px){
+ .header-inner{padding:0 18px;gap:12px}.brand{min-width:185px}.brand-words strong{font-size:18px}.brand-words b{font-size:16px}.brand-mark{font-size:42px}
+ .main-nav{gap:15px;font-size:12px}.header-cta{padding:9px 11px;font-size:12px}
+ .hero-copy{width:52%;padding-left:24px}.hero-photo{width:55%}.hero-copy p{font-size:14px}
+ .benefit{gap:8px}.benefit-icon{font-size:34px}.benefit h3{font-size:13px}.benefit p{font-size:10px}
+ .range-card{height:205px;padding:13px}.range-copy h3{font-size:21px}.range-copy p{font-size:13px}.range-card .button{font-size:11px;padding:9px}
+ .product-image{height:120px}.product-copy{padding:7px}.product-copy h3{font-size:13px}
+}
+@media(max-width:650px){
+ .site-header{height:auto}.header-inner{min-height:66px;flex-wrap:wrap;padding:8px 15px}.brand{min-width:0}.main-nav{order:3;width:100%;height:35px;justify-content:space-between;gap:8px;font-size:10px}.main-nav a.active:after{bottom:0}.header-cta{margin-left:auto}
+ .hero{height:auto;min-height:390px;display:block}.hero-copy{width:100%;padding:24px 20px 180px;background:linear-gradient(180deg,#061b39 0%,#061b39 58%,transparent 100%)}.hero-copy h1{font-size:32px}.hero-copy p{font-size:13px}.hero-photo{width:100%;height:205px;top:auto;bottom:0;clip-path:polygon(0 8%,100% 0,100% 100%,0 100%)}.hero-actions{gap:7px}.button{font-size:11px;padding:10px}
+ .benefits{grid-template-columns:1fr 1fr;padding:10px 8px;gap:10px}.benefit{justify-content:flex-start;padding:5px 10px;border-right:0;border-bottom:1px solid #e1e5ea}.benefit:nth-child(odd){border-right:1px solid #d7dce3}.benefit-icon{font-size:30px}.benefit h3{font-size:12px}.benefit p{font-size:9px}
+ .ranges{padding:18px 12px 0}.intro-heading h2{font-size:25px}.intro-heading p{font-size:12px}.range-grid{grid-template-columns:1fr;gap:10px}.range-card{height:190px}.range-copy{width:52%}.range-copy h3{font-size:20px}.range-copy p{font-size:12px;max-width:170px}.range-card img{width:57%}
+ .catalog{padding:0 12px}.catalog-section{padding-top:17px}.section-heading{margin:0 2px 10px}.section-heading h2{font-size:20px}.section-heading>a{font-size:10px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.product-image{height:125px}.product-copy h3{font-size:13px}.product-copy p{font-size:10px;min-height:38px}
+ .enquiry-banner{margin:20px 12px 10px;padding:16px;gap:12px;flex-wrap:wrap}.school-icon{width:48px;border:0;font-size:36px}.school-icon span{font-size:17px;top:16px;left:16px}.enquiry-copy{flex:1 1 calc(100% - 65px)}.enquiry-copy h2{font-size:17px}.enquiry-copy p{font-size:10px}.enquiry-banner>.button{margin-left:60px}
+ .site-footer{padding:20px 18px}.footer-inner{grid-template-columns:1fr 1fr;gap:20px}.brand-footer{grid-column:1/-1;border:0;border-bottom:1px solid #8c9aab;padding-bottom:12px}.contact-col{border:0;padding:0}
+}
+</style></head><body><main id="home">
+<header class="site-header"><div class="header-inner"><a class="brand"><span class="brand-mark">R</span><span class="brand-words"><strong>RIDHVICK</strong><b>UNIFORMS</b></span></a><nav class="main-nav"><a class="active">Home</a><a>Knitted Range ⌄</a><a>Woven Range ⌄</a><a>Capabilities</a><a>Contact</a></nav><a class="header-cta">✉ &nbsp; Enquire Now</a></div></header>
+<section class="hero"><div class="hero-copy"><h1>Uniforms made for<br><em>everyday excellence.</em></h1><p>Knitted apparel expertise and a complete range of<br class="desktop-break"> woven uniforms for schools, colleges and institutions.</p><div class="hero-actions"><a class="button button-green">▦ &nbsp; Explore Knitted Range <b>→</b></a><a class="button button-outline">▦ &nbsp; Explore Woven Range <b>→</b></a></div></div><div class="hero-photo"><img src="/images/hero-students.jpg" alt="Students wearing Ridhvick school uniforms"></div></section>
+<section class="benefits"><div class="benefit"><span class="benefit-icon">❖</span><div><h3>Knitted Fabric<br>Expertise</h3><p>Polos, sportswear and<br>active uniforms</p></div></div><div class="benefit"><span class="benefit-icon">♧</span><div><h3>Comfort-led<br>Design</h3><p>Breathable, flexible<br>and easy to maintain</p></div></div><div class="benefit"><span class="benefit-icon">♢</span><div><h3>Durable<br>Construction</h3><p>Designed for<br>institutional use</p></div></div><div class="benefit"><span class="benefit-icon">▤</span><div><h3>Manufacturing<br>Partner</h3><p>From product development<br>to delivery</p></div></div></section>
+<section class="ranges"><div class="intro-heading"><h2>Explore our uniform ranges</h2><span class="green-underline"></span><p>Two complementary product divisions. One institutional apparel partner.</p></div><div class="range-grid"><a class="range-card knitted-range"><div class="range-copy"><h3>Knitted Range</h3><p>High-performance knitted uniforms designed for comfort, movement and daily wear.</p><span class="button button-green">View Knitted Range <b>→</b></span></div><img src="/images/knitted-range.jpg"></a><a class="range-card woven-range"><div class="range-copy"><h3>Woven Range</h3><p>A complete selection of woven uniforms for a smart, structured and professional look.</p><span class="button button-green">View Woven Range <b>→</b></span></div><img src="/images/woven-range.jpg"></a></div></section>
+<div class="catalog"><section class="catalog-section"><div class="section-heading"><div><h2>Knitted range highlights</h2><span class="green-underline"></span></div><a>View All Knitted Products →</a></div><div class="product-grid"><article class="product-card"><a class="product-image"><img src="/images/classic-polo.jpg" alt="Classic Polo Uniform"></a><div class="product-copy"><h3>Classic Polo Uniform</h3><p>Premium polo shirts in breathable knitted fabrics for all-day comfort.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/performance-set.jpg" alt="Performance Sports Set"></a><div class="product-copy"><h3>Performance Sports Set</h3><p>Lightweight, moisture-wicking sports uniforms for active use.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/tracksuit.jpg" alt="School Tracksuit"></a><div class="product-copy"><h3>School Tracksuit</h3><p>Durable and comfortable tracksuits for sports and daily activities.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/house-colour-polo.jpg" alt="House Colour Polo"></a><div class="product-copy"><h3>House Colour Polo</h3><p>House T-shirts in vibrant, long-lasting colours for school events and activities.</p><a class="text-link">Enquire Now <span>→</span></a></div></article></div></section><section class="catalog-section"><div class="section-heading"><div><h2>Woven uniform categories</h2><span class="green-underline"></span></div><a>View All Woven Products →</a></div><div class="product-grid"><article class="product-card"><a class="product-image"><img src="/images/formal-shirt.jpg" alt="Formal Uniform Shirt"></a><div class="product-copy"><h3>Formal Uniform Shirt</h3><p>School and institutional shirts in comfortable, durable woven fabrics.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/woven-bottoms.jpg" alt="Woven Uniform Bottoms"></a><div class="product-copy"><h3>Woven Uniform Bottoms</h3><p>Trousers and skirts in sturdy, easy-care fabrics for everyday use.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/school-blazer.jpg" alt="School Blazer"></a><div class="product-copy"><h3>School Blazer</h3><p>Smart and well-structured blazers for a formal and premium look.</p><a class="text-link">Enquire Now <span>→</span></a></div></article><article class="product-card"><a class="product-image"><img src="/images/pinafore.jpg" alt="Pinafore"></a><div class="product-copy"><h3>Pinafore</h3><p>Classic pinafores with a neat fit and comfortable wear.</p><a class="text-link">Enquire Now <span>→</span></a></div></article></div></section></div>
+<section class="enquiry-banner"><div class="school-icon">⌂<span>▥</span></div><div class="enquiry-copy"><h2>Let’s build your uniform programme.</h2><p>Partner with Ridhvick Uniforms for customised, reliable and scalable uniform<br class="desktop-break"> solutions for schools, colleges and institutions.</p></div><a class="button button-green">✉ &nbsp; Start an Enquiry <b>→</b></a></section>
+<footer class="site-footer"><div class="footer-inner"><a class="brand brand-footer"><span class="brand-mark">R</span><span class="brand-words"><strong>RIDHVICK</strong><b>UNIFORMS</b></span></a><div class="footer-col"><h3>Quick Links</h3><a>Home</a><a>Knitted Range</a><a>Woven Range</a></div><div class="footer-col"><h3>Capabilities</h3><a>Fabrics &amp; Materials</a><a>Manufacturing</a><a>Quality &amp; Compliance</a></div><div class="footer-col contact-col"><h3>Contact Us</h3><a>⌕ &nbsp; +91 95001 11321</a><a>✉ &nbsp; sales@ridhvickapparels.in</a><span>⌖ &nbsp; Chennai, Tamil Nadu, India</span></div></div></footer></main></body></html>
